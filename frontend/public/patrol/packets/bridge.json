@@ -1,0 +1,9 @@
+{
+  "format": 1, "number": "QS-0917-C", "title": "青石桥联合巡查", "sender": "田雨", "recipient": "罗汐", "created": "2026-09-17 19:00",
+  "slips": [
+    {"reference":"Q-12","module":"water_quality","section":"RIVE-0001","observer":"田雨","fields":{"检测断面":"RIVE-0001","溶解氧":"5.3","氨氮含量":"0.6"}},
+    {"reference":"O-11","module":"outfall_log","section":"RIVE-0001","observer":"罗汐","fields":{"排污口编号":"QS-P08","排放类型":"雨污合流","排放状态":"待核验"}},
+    {"reference":"P-08","module":"photo_log","section":"RIVE-0001","observer":"罗汐","fields":{"拍摄位置":"RIVE-0001","拍摄方向":"向东","拍摄日期":"2026-09-17"}},
+    {"reference":"F-06","module":"fish_survey","section":"RIVE-0001","observer":"田雨","fields":{"鱼种名称":"鲫","捕获数量":"3","调查方法":"岸边定点调查"}}
+  ]
+}

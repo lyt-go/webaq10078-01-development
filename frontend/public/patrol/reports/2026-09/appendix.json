@@ -1,0 +1,6 @@
+{"version":"RP-2609-02","findings":[
+  {"reference":"09-QS-Q3","section":"RIVE-0001","type":"水质复测","result":"7 份有效样本达标","source":"青石桥断面复测表第 2 版"},
+  {"reference":"09-NZ-A1","section":"RIVE-0002","type":"雨后复查","result":"1 份有效样本超标","source":"南汊闸 9 月复核表"},
+  {"reference":"09-QS-P8","section":"RIVE-0001","type":"排口状态","result":"待现场复查","source":"QS-P08 上报记录"},
+  {"reference":"09-XZ-G2","section":"RIVE-0003","type":"岸线维护","result":"新增 1 处待处理","source":"西洲渡口巡查交接册"}
+]}

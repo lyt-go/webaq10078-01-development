@@ -1,0 +1,9 @@
+{
+  "format": 1, "number": "NZ-0917-B", "title": "南汊闸雨后交班", "sender": "许舟", "recipient": "田雨", "created": "2026-09-17 17:30",
+  "slips": [
+    {"reference":"W-02","module":"water_level","section":"RIVE-0002","observer":"许舟","fields":{"观测时刻":"2026-09-17 07:45","水位高程":"3.33","流量数值":"25.6"}},
+    {"reference":"Y-03","module":"rainfall","section":"RIVE-0002","observer":"田雨","fields":{"观测时段":"2026-09-17 07:15–07:45","降雨量":"7.2","降雨强度":"14.4"}},
+    {"reference":"A-09","module":"algae_bloom","section":"RIVE-0002","observer":"田雨","fields":{"藻类密度":"81","水华面积":"160","监测日期":"2026-09-17"}},
+    {"reference":"M-04","module":"equip_maint","section":"RIVE-0002","observer":"许舟","fields":{"设备名称":"南汊闸水尺","维护类型":"校准","维护日期":"2026-09-17"}}
+  ]
+}

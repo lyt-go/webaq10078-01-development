@@ -1,0 +1,6 @@
+[
+  {"id":"QS-0710","time":"2026-09-17 07:10","level":3.58,"flow":41.2,"rainfall":4.1,"revision":1},
+  {"id":"QS-0740","time":"2026-09-17 07:40","level":3.68,"flow":46.6,"rainfall":9.2,"revision":1},
+  {"id":"QS-0810","time":"2026-09-17 08:10","level":3.81,"flow":48.1,"rainfall":3.7,"revision":1},
+  {"id":"QS-0810","time":"2026-09-17 08:10","level":3.63,"flow":43.8,"rainfall":3.7,"revision":2}
+]

@@ -1,0 +1,5 @@
+{"version":"RP-2608-01","findings":[
+  {"reference":"08-NZ-Q1","section":"RIVE-0002","type":"水质抽查","result":"15 份有效样本达标","source":"南汊闸断面采样簿"},
+  {"reference":"08-XZ-Q2","section":"RIVE-0003","type":"常规复测","result":"1 份有效样本超标","source":"西洲渡口夜班复测单"},
+  {"reference":"08-QS-P5","section":"RIVE-0001","type":"排口状态","result":"核验完成","source":"QS-P05 现场登记"}
+]}

@@ -1,0 +1,9 @@
+{
+  "format": 1, "number": "XZ-0917-A", "title": "西洲岸线交班", "sender": "罗汐", "recipient": "许舟", "created": "2026-09-17 10:30",
+  "slips": [
+    {"reference":"E-12","module":"bank_erosion","section":"RIVE-0003","observer":"罗汐","fields":{"坍塌位置":"西洲渡口 K1+050","坍塌长度":"12","严重程度":"较重"}},
+    {"reference":"D-08","module":"embank_damage","section":"RIVE-0003","observer":"王潜","fields":{"病害类型":"裂缝","病害位置":"西洲渡口 K1+100","严重等级":"二级"}},
+    {"reference":"P-05","module":"photo_log","section":"RIVE-0003","observer":"王潜","fields":{"拍摄位置":"RIVE-0003","拍摄方向":"向西","拍摄日期":"2026-09-17"}},
+    {"reference":"G-02","module":"trash_log","section":"RIVE-0003","observer":"罗汐","fields":{"漂浮物类型":"泡沫碎片","覆盖面积":"15","发现位置":"RIVE-0003"}}
+  ]
+}
